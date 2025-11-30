@@ -81,7 +81,7 @@ export default function Home() {
               <div className="w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-violet-600 to-purple-800">
                 <Image
                   src="/avata-user.jpg"
-                  alt="Đỗ Trung Thành"
+                  alt="TrầnHoàngThanh"
                   width={160}
                   height={160}
                   className="w-full h-full object-cover"
@@ -91,17 +91,17 @@ export default function Home() {
             </div>
 
             <h1 className="text-3xl md:text-2xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white to-violet-400 animate-gradient">
-              Đỗ Thành #1110
+              Hoàng Thanh #707
             </h1>
 
             <div className="flex items-center text-violet-300 space-x-2 -mt-1">
               <Calendar className="h-4 w-4" />
-              <span>11/10/2007</span>
+              <span>12/07/2007</span>
             </div>
 
             <div className="flex items-center text-violet-300 space-x-2 -mt-1">
               <MapPin className="h-4 w-4" />
-              <span>Bắc Ninh, Việt Nam</span>
+              <span>Phú Thọ, Việt Nam</span>
             </div>
 
             <p className="max-w-[600px] text-zinc-400 md:text-xl mt-4">
@@ -109,17 +109,17 @@ export default function Home() {
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 mt-6" data-aos="fade-up" data-aos-delay="100">
-              <SocialButton href="https://github.com/thanhdo1110" icon={<Github />} label="GitHub" />
-              <SocialButton href="https://www.facebook.com/thanhdo1110.ctdo/" icon={<Facebook />} label="Facebook" />
-              <SocialButton href="https://www.youtube.com/@thanhdo1110" icon={<Youtube />} label="YouTube" />
-              <SocialButton href="https://t.me/dothanh1110" icon={<Send />} label="Telegram" />
-              <SocialButton href="https://t.me/ctdotech" icon={<Send />} label="CTDO Tech" />
-              <SocialButton href="https://discord.gg/r3vCRDX3Zt" icon={<DiscordIcon />} label="Discord" />
+              <SocialButton href="https://github.com/jhz707" icon={<Github />} label="GitHub" />
+              <SocialButton href="https://www.facebook.com/jhz707/" icon={<Facebook />} label="Facebook" />
+              <SocialButton href="https://www.youtube.com/jhz707" icon={<Youtube />} label="YouTube" />
+              <SocialButton href="https://t.me/jhz707" icon={<Send />} label="Telegram" />
+              <SocialButton href="https://t.me/jhz707" icon={<Send />} label="Xjao707" />
+              <SocialButton href="https://discord.gg/xjaocrz1207" icon={<DiscordIcon />} label="Discord" />
             </div>
 
             <div className="flex flex-wrap justify-center gap-3 mt-2" data-aos="fade-up" data-aos-delay="200">
-              <WebsiteButton href="https://ctdo.net" label="CTDO.NET" />
-              <WebsiteButton href="https://ctdo.dev" label="CTDO.DEV" />
+              <WebsiteButton href="https://jhz.707" label="Xjao007" />
+              <WebsiteButton href="https://jhz.707" label="Xjao707" />
             </div>
           </div>
 
@@ -135,52 +135,53 @@ export default function Home() {
           <div className="container px-4 md:px-6 mx-auto">
             <div className="flex flex-col md:flex-row gap-10 items-center">
               <div className="w-full md:w-1/2" data-aos="fade-right">
-                <h2 className="text-3xl md:text-4xl font-bold mb-6 text-violet-400">About Me</h2>
+                <h2 className="text-3xl md:text-4xl font-bold mb-6 text-violet-400">Về Tôi</h2>
                 <div className="space-y-4 text-zinc-300">
-                  <p>Hi, I'm Thành! I was born on October 11, 2007, and I'm from Bắc Ninh, Vietnam.</p>
+                  <p>Chào,Mình Là Thanh! Mình Sinh Ngày 12, Tháng 7, 2007, Và Mình Đến Từ Phú Thọ, Việt Nam.</p>
                   <p>
-                    I have a passion for exploring digital systems, finding tricks and bugs in apps and websites, as
-                    well as cracking applications and diving deep into technology.
+                    Mình sẽ bên nhau ở muôn kiếp sau, hay sẽ không biết nhau?
+Tim là sỏi đá thì cũng phải biết đau, yêu thương làm gì, anh không luyến tiếc đâu
+Biết có không em, mình sẽ lại tương phùng, tái ngộ bên trong hình hài khác
+Gặp nhau nhưng mà chỉ cảm thấy lòng mơ hồ, mang máng như lời một bài hát..
                   </p>
                   <p>
-                    When I'm not hunting for bugs, I enjoy working on various tech projects and sharing my knowledge
-                    with others through my online platforms and community.
+                    Hẹn em đời sau mình sẽ tìm nhau, thêm một lần vẹn duyên..!
                   </p>
                 </div>
 
                 <div className="mt-8" data-aos="fade-up" data-aos-delay="100">
-                  <h3 className="text-xl font-semibold mb-4 text-violet-400">Interests</h3>
+                  <h3 className="text-xl font-semibold mb-4 text-violet-400">Sở Thích</h3>
                   <div className="flex flex-wrap gap-2">
-                    <Pill>Bug Hunting</Pill>
-                    <Pill>App Cracking</Pill>
-                    <Pill>Web Exploitation</Pill>
-                    <Pill>Cybersecurity</Pill>
-                    <Pill>Technology</Pill>
+                    <Pill>Chơi Game</Pill>
+                    <Pill>Ngủ</Pill>
+                    <Pill>Chơi Game</Pill>
+                    <Pill>Ngủ</Pill>
+                    <Pill>Và Ngủ</Pill>
                   </div>
                 </div>
               </div>
 
               <div className="w-full md:w-1/2 grid grid-cols-2 gap-4">
                 <StatCard
-                  title="Tech Explorations"
+                  title="Ba' San Phi Phai"
                   value="100+"
                   icon={<Bug className="h-5 w-5 text-violet-400" />}
                   delay={100}
                 />
                 <StatCard
-                  title="Projects"
-                  value="20+"
+                  title="Kh Phai Trai AOV =))"
+                  value="18+"
                   icon={<Code2 className="h-5 w-5 text-violet-400" />}
                   delay={200}
                 />
                 <StatCard
-                  title="Tutorials"
+                  title="XjaoJHZ"
                   value="YouTube"
                   icon={<Youtube className="h-5 w-5 text-violet-400" />}
                   delay={300}
                 />
                 <StatCard
-                  title="Community"
+                  title="Xjao707"
                   value="Discord"
                   icon={<DiscordIcon className="h-5 w-5 text-violet-400" />}
                   delay={400}
@@ -200,55 +201,55 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               <SocialCard
                 title="GitHub"
-                username="thanhdo1110"
-                description="Where I upload and share my projects and source code"
+                username="jhz707"
+                description="Nơi Chứa Những Thứ Xàm Xí Của Mình=))"
                 icon={<Github className="h-8 w-8" />}
-                url="https://github.com/thanhdo1110"
+                url="https://github.com/jhz707"
                 delay={100}
               />
 
               <SocialCard
                 title="YouTube"
-                username="@thanhdo1110"
-                description="Channel for sharing knowledge and tutorials"
+                username="@xjaojhz707"
+                description="Hãy sống như thể hôm nay là ngày cuối cùng bạn được sống."
                 icon={<Youtube className="h-8 w-8" />}
-                url="https://www.youtube.com/@thanhdo1110"
+                url="https://www.youtube.com/jhz707"
                 delay={200}
               />
 
               <SocialCard
                 title="Facebook"
-                username="thanhdo1110.ctdo"
-                description="My personal page for updates and connections"
+                username="tranhthanh707"
+                description="Mỗi ngày là một cơ hội để trở nên tốt hơn."
                 icon={<Facebook className="h-8 w-8" />}
-                url="https://www.facebook.com/thanhdo1110.ctdo/"
+                url="https://www.facebook.com/jhz707/"
                 delay={300}
               />
 
               <SocialCard
                 title="Telegram"
-                username="dothanh1110"
-                description="Where I share simple source code and projects"
+                username="xjaojhz707"
+                description="Mọi vết thương đều dạy ta một bài học về sự kiên cường."
                 icon={<Send className="h-8 w-8" />}
-                url="https://t.me/dothanh1110"
+                url="https://t.me/jhz707"
                 delay={400}
               />
 
               <SocialCard
                 title="Telegram Channel"
-                username="ctdotech"
-                description="Notifications about new blog posts and tech info"
+                username="XjaoJHZ707"
+                description="Đôi khi, im lặng là câu trả lời hay nhất."
                 icon={<Send className="h-8 w-8" />}
-                url="https://t.me/ctdotech"
+                url="https://t.me/jhz707"
                 delay={500}
               />
 
               <SocialCard
                 title="Discord"
-                username="CTDOTEAM"
-                description="Community server with various channels"
+                username="JHZ707"
+                description="Tất cả đều sẽ trở thành quá khứ."
                 icon={<DiscordIcon className="h-8 w-8" />}
-                url="https://discord.gg/r3vCRDX3Zt"
+                url="https://discord.gg/JHZ707"
                 delay={600}
               />
             </div>
@@ -256,19 +257,19 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
               <SocialCard
                 title="CTDO.NET"
-                username="Tech Blog"
-                description="Technology blog with the latest tech news and tutorials"
+                username="Tran Hoang Thanh 707"
+                description="Mỗi ngày là một món quà từ cuộc sống."
                 icon={<ExternalLink className="h-8 w-8" />}
-                url="https://ctdo.net"
+                url="https://jhz707"
                 delay={700}
               />
 
               <SocialCard
-                title="CTDO.DEV"
-                username="Developer Resources"
-                description="API repository and test source code for developers"
+                title="JHZ.707"
+                username="TreTrau2K13"
+                description="Hiện tại chính là nền móng cho tương lai."
                 icon={<Code2 className="h-8 w-8" />}
-                url="https://ctdo.dev"
+                url="https://jhz.707"
                 delay={800}
               />
             </div>
@@ -280,34 +281,34 @@ export default function Home() {
           <div className="container px-4 md:px-6 mx-auto">
             <div className="flex flex-col md:flex-row justify-between items-center">
               <div className="mb-4 md:mb-0">
-                <h3 className="text-xl font-bold text-violet-400">Đỗ Trung Thành</h3>
-                <p className="text-zinc-400">© {new Date().getFullYear()} - All rights reserved</p>
+                <h3 className="text-xl font-bold text-violet-400">Trần Hoàng Thanh</h3>
+                <p className="text-zinc-400">© {new Date().getFullYear()} - Ngày hôm nay không bao giờ lặp lại.</p>
               </div>
 
               <div className="flex space-x-4">
                 <Link
-                  href="https://github.com/thanhdo1110"
+                  href="https://github.com/jhz707"
                   className="text-zinc-400 hover:text-violet-400 transition-colors"
                 >
                   <Github className="h-5 w-5" />
                 </Link>
                 <Link
-                  href="https://www.facebook.com/thanhdo1110.ctdo/"
+                  href="https://www.facebook.com/jhz707/"
                   className="text-zinc-400 hover:text-violet-400 transition-colors"
                 >
                   <Facebook className="h-5 w-5" />
                 </Link>
                 <Link
-                  href="https://www.youtube.com/@thanhdo1110"
+                  href="https://www.youtube.com/@jhz707"
                   className="text-zinc-400 hover:text-violet-400 transition-colors"
                 >
                   <Youtube className="h-5 w-5" />
                 </Link>
-                <Link href="https://t.me/dothanh1110" className="text-zinc-400 hover:text-violet-400 transition-colors">
+                <Link href="https://t.me/jhz707" className="text-zinc-400 hover:text-violet-400 transition-colors">
                   <Send className="h-5 w-5" />
                 </Link>
                 <Link
-                  href="https://discord.gg/r3vCRDX3Zt"
+                  href="https://discord.gg/jhz707"
                   className="text-zinc-400 hover:text-violet-400 transition-colors"
                 >
                   <DiscordIcon className="h-5 w-5" />
